@@ -8,6 +8,8 @@ Full-stack Web Developer based in Taipei, Taiwan. I build web apps and AI tools.
 
 ### Products
 
+- **[estack](https://github.com/EricTsai83/estack)** — My agent skills for T3 Code.
+
 - **[ericts/ui](https://ui.ericts.com)** · [Source code](https://github.com/EricTsai83/ericts-ui) — A collection of well-animated UI components and animation-related hooks.
 
 - **[recordstuff](https://record.ericts.com)** · [Source code](https://github.com/EricTsai83/recordstuff) — Open-source screen recorder: capture your screen with system audio, mic and camera, then edit and export to MP4. Local-only, no account needed.
