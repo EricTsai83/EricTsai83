@@ -6,24 +6,24 @@ Full-stack Web Developer based in Taipei, Taiwan. I build web apps and AI tools.
 
 ## Current Projects
 
-### Products
+### Apps
 
-- **[estack](https://github.com/EricTsai83/estack)** — My agent skills for T3 Code.
+- **[recordstuff](https://record.ericts.com)** · [Source code](https://github.com/EricTsai83/recordstuff) — Record your screen, system audio, mic, and camera. Edit and export to MP4 locally without an account.
+- **[drawstuff](https://draw.ericts.com)** · [Source code](https://github.com/EricTsai83/drawstuff) — An Excalidraw whiteboard with cloud sync, workspace management, and end-to-end encrypted sharing.
 
-- **[ericts/ui](https://ui.ericts.com)** · [Source code](https://github.com/EricTsai83/ericts-ui) — A collection of well-animated UI components and animation-related hooks.
+### UI & Creative Coding
 
-- **[recordstuff](https://record.ericts.com)** · [Source code](https://github.com/EricTsai83/recordstuff) — Open-source screen recorder: capture your screen with system audio, mic and camera, then edit and export to MP4. Local-only, no account needed.
+- **[ericts/ui](https://ui.ericts.com)** · [Source code](https://github.com/EricTsai83/ericts-ui) — Animated UI components and reusable animation hooks.
+- **[Vibe Gallery](https://vg.ericts.com)** · [Source code](https://github.com/EricTsai83/vibe-gallery) — A gallery of reusable React site templates and interactive animations built with Canvas and WebGL.
 
-- **[drawstuff](https://draw.ericts.com)** · [Source code](https://github.com/EricTsai83/drawstuff) — Cloud-synced whiteboard built on Excalidraw, with end-to-end encrypted sharing and workspace management.
+### Developer Tools
 
-- **[reviewstuff](https://github.com/EricTsai83/reviewstuff)** — A local code review CLI that turns Git changes into structured, budget-aware reports through pluggable review engines.
+- **[estack](https://github.com/EricTsai83/estack)** — My collection of agent skills for T3 Code.
+- **[reviewstuff](https://github.com/EricTsai83/reviewstuff)** — A local CLI for reviewing Git changes with pluggable engines, budget controls, and structured reports.
+- **[prompt-profile](https://erictsai83.github.io/prompt-profile/demo/full/report.html)** · [Source code](https://github.com/EricTsai83/prompt-profile) · [npm](https://www.npmjs.com/package/prompt-profile) — Analyzes your Claude Code and Codex prompts locally to build a profile of your prompting habits.
+- **[Systify](https://systify.vercel.app)** · [Source code](https://github.com/EricTsai83/systify) — Helps you understand unfamiliar codebases with explanations grounded in the repository.
 
-- **[prompt-profile](https://erictsai83.github.io/prompt-profile/demo/full/report.html)** · [Source code](https://github.com/EricTsai83/prompt-profile) · [npm](https://www.npmjs.com/package/prompt-profile) — Analyzes your past Claude Code and Codex prompts locally and generates a personal profile.
+### Infrastructure
 
-- **[Systify](https://systify.vercel.app)** · [Source code](https://github.com/EricTsai83/systify) — An open-source repository analysis tool that helps you understand unfamiliar codebases using repository-specific, grounded context.
-
-- **[OptStuff](https://optstuff.vercel.app)** · [Source code](https://github.com/EricTsai83/optstuff) — Real-time image optimization service: format conversion, resizing, and quality control via URL params, secured with HMAC signatures.
-
-### Templates & Infra
-
-- **[Next.js Self-Host](https://github.com/EricTsai83/next-self-host)** — Auto-deploy a Next.js app to your own VPS with GitHub Actions
+- **[OptStuff](https://optstuff.vercel.app)** · [Source code](https://github.com/EricTsai83/optstuff) — Resize, convert, and optimize images on demand using signed URLs.
+- **[Next.js Self-Host](https://github.com/EricTsai83/next-self-host)** — Deploy a Next.js app to your own VPS automatically with GitHub Actions.
