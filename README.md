@@ -19,7 +19,7 @@ Full-stack Web Developer based in Taipei, Taiwan. I build web apps and AI tools.
 ### Developer Tools
 
 - **[estack](https://github.com/EricTsai83/estack)** — My collection of agent skills for T3 Code.
-- **[reviewstuff](https://github.com/EricTsai83/reviewstuff)** — A local CLI for reviewing Git changes with pluggable engines, budget controls, and structured reports.
+- **[keepstuff](https://github.com/EricTsai83/keepstuff)** · [npm](https://www.npmjs.com/package/keepstuff) — A self-hosted alternative to Claude Artifacts. Save and share HTML pages from Claude Code, Codex, or any AI agent that can use a CLI.
 - **[prompt-profile](https://erictsai83.github.io/prompt-profile/demo/full/report.html)** · [Source code](https://github.com/EricTsai83/prompt-profile) · [npm](https://www.npmjs.com/package/prompt-profile) — Analyzes your Claude Code and Codex prompts locally to build a profile of your prompting habits.
 - **[Systify](https://systify.vercel.app)** · [Source code](https://github.com/EricTsai83/systify) — Helps you understand unfamiliar codebases with explanations grounded in the repository.
 
